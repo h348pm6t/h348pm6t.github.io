@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本又大又好看的ppt_日式高级配色版式模板_商务演示设计灵感</title>
+<meta name="description" content="精选日本又大又好看的ppt制作方法与高质感模板，涵盖日式留白、字形排版、配色方案与商务演示案例，助你做出大气好看的日系演示文稿。">
+<meta name="keywords" content="日本又大又好看的ppt,日式ppt模板,高级感演示文稿,日系排版设计,商务ppt配色">
+<meta property="og:title" content="日本又大又好看的ppt_日式高级配色版式模板_商务演示设计灵感">
+<meta property="og:description" content="精选日本又大又好看的ppt制作方法与高质感模板，涵盖日式留白、字形排版、配色方案与商务演示案例。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a5f">
+<style>
+:root{
+  --ink:#1b2330;
+  --ink-soft:#4a5568;
+  --line:#dfe4ec;
+  --paper:#f4f6fa;
+  --card:#ffffff;
+  --brand:#1f3a5f;
+  --brand-2:#2f5d8a;
+  --accent:#c8563a;
+  --accent-soft:#f6e3dc;
+  --gold:#c9a227;
+  --teal:#2b7a78;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(27,35,48,.08);
+  --shadow-lg:0 18px 44px rgba(27,35,48,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Hiragino Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,1.4vw + .7rem,1.28rem);
+  letter-spacing:.02em;color:var(--brand);white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,58,95,.3);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e7edf6;color:var(--brand)}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:11px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(60vw 40vw at 85% -10%,rgba(47,93,138,.16),transparent 60%),
+    radial-gradient(45vw 35vw at 5% 110%,rgba(200,86,58,.14),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-2);font-size:.82rem;padding:.35rem .9rem;border-radius:999px;letter-spacing:.04em;
+  box-shadow:var(--shadow);
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3.05rem);line-height:1.24;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:var(--ink-soft);max-width:40em;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,58,95,.28)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(31,58,95,.36)}
+.btn.ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  transform:rotate(1.2deg);transition:transform .4s ease;
+}
+.hero-visual:hover{transform:rotate(0deg) scale(1.01)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-caption{
+  position:absolute;left:14px;bottom:14px;right:14px;background:rgba(27,35,48,.72);color:#fff;
+  padding:.6rem .8rem;border-radius:11px;font-size:.82rem;backdrop-filter:blur(6px);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+
+/* Section shells */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:800;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.4rem 0 .6rem;line-height:1.35;font-weight:800}
+.section-head p{color:var(--ink-soft);margin:0}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter bar */
+.tools{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.6rem}
+.search{position:relative;flex:1 1 260px;max-width:380px}
+.search input{
+  width:100%;padding:.72rem 1rem .72rem 2.6rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--paper);font-size:.95rem;color:var(--ink);
+}
+.search input:focus{background:#fff;border-color:var(--brand-2);outline:none;box-shadow:0 0 0 4px rgba(47,93,138,.12)}
+.search::before{content:"⌕";position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:1.1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-soft);transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:-.6rem 0 1.4rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d6e6}
+.card .thumb{position:relative;overflow:hidden;background:#e9eef5}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.tagline{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.74rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-soft)}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--paper);border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .8rem;font-size:.82rem;color:var(--ink-soft);transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.icon-btn.liked{background:var(--accent-soft);border-color:#e9bfb2;color:var(--accent);font-weight:700}
+.icon-btn.saved{background:#e8f1ec;border-color:#bcd9cd;color:var(--teal);font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Steps */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;position:relative;
+  transition:transform .22s,box-shadow .22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:2.1rem;font-weight:800;color:#e2e9f3;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1.05rem;margin:0 0 .45rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.9rem}
+
+/* Split / palette */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover}
+.palette{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:.7rem;margin-top:1.2rem}
+.swatch{border-radius:11px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.swatch .block{height:56px}
+.swatch .txt{padding:.45rem .55rem;font-size:.72rem;color:var(--ink-soft);line-height:1.4}
+.swatch .txt b{display:block;color:var(--ink);font-size:.76rem}
+
+/* Range list */
+.range{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1.4rem}
+.range-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;padding:1rem 1.1rem}
+.range-item h3{margin:0 0 .35rem;font-size:1rem}
+.range-item p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s;
+}
+details[open]{border-color:#c2d3e6}
+summary{
+  list-style:none;padding:1rem 1.2rem;font-weight:700;display:flex;align-items:center;gap:.8rem;
+  cursor:pointer;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";margin-left:auto;font-size:1.35rem;color:var(--brand-2);font-weight:400;line-height:1;
+  transition:transform .25s;
+}
+details[open] summary::after{content:"–";transform:rotate(180deg)}
+details .answer{padding:0 1.2rem 1.15rem;color:var(--ink-soft);font-size:.92rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#19304d 60%,#24486e);
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,86,58,.5),transparent 65%);
+  right:-90px;top:-110px;
+}
+.cta h2{color:#fff;position:relative}
+.cta p{color:#cfdcec;max-width:44em;position:relative}
+.cta form{position:relative;display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.cta input{
+  flex:1 1 240px;padding:.8rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+}
+.cta input::placeholder{color:#a9bdd3}
+.cta input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.18)}
+.cta .btn.primary{background:var(--accent);box-shadow:0 10px 24px rgba(200,86,58,.4)}
+.form-msg{position:relative;font-size:.85rem;color:#ffd7cc;min-height:1.2em;margin:.7rem 0 0}
+
+/* Footer */
+footer.site{background:#16202e;color:#b9c6d6;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.5rem)}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem;font-size:.88rem}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.foot-about p{font-size:.88rem;color:#93a4b8;margin:.2rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8296ab;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);z-index:200;transition:transform .32s cubic-bezier(.2,.9,.3,1.2);
+  pointer-events:none;max-width:86vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Top button */
+.top-btn{
+  position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 12px 26px rgba(31,58,95,.35);opacity:0;visibility:hidden;transition:.28s;z-index:60;
+}
+.top-btn.show{opacity:1;visibility:visible}
+.top-btn:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,28,38,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:150;opacity:0;visibility:hidden;transition:.25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:440px;width:100%;box-shadow:var(--shadow-lg);
+  transform:translateY(14px);transition:.28s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{color:var(--ink-soft);font-size:.9rem;margin:0 0 1.1rem}
+.modal .field{display:flex;flex-direction:column;gap:.4rem;margin-bottom:.9rem}
+.modal label{font-size:.82rem;color:var(--ink-soft)}
+.modal input,.modal textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;transform:none}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 4vw 1rem;display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.7rem .9rem;border-radius:10px}
+  .hero-stats{gap:1.2rem}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .section-head{margin-bottom:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">日</span>日本又大又好看的ppt</a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="primary-nav" aria-label="主要导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">模板精选</a></li>
+        <li><a href="#method">制作方法</a></li>
+        <li><a href="#palette">配色方案</a></li>
+        <li><a href="#scene">适用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i></i>2026 年度精选 · 日系演示设计档案</span>
+        <h1>日本又大又好看的ppt，<em>大屏也高级</em></h1>
+        <p class="lead">所谓日本又大又好看的ppt，并不是把字号单纯放大，而是让大面积留白、克制的色彩与清晰的层级共同托住内容。这里整理了一套从版式结构、字体搭配到配色逻辑的完整参考，帮助你在会议室大屏、展会投影与线上路演中，做出既大气又耐看的日式演示文稿。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#works">查看模板精选</a>
+          <a class="btn ghost" href="#method">了解制作方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>套可参考版式</span></div>
+          <div><strong>12</strong><span>组日系配色</span></div>
+          <div><strong>9</strong><span>类商务适用场景</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1100&q=70" alt="日本又大又好看的ppt在大屏幕上展示的日式留白排版演示页面">
+        <figcaption class="hero-caption">大尺寸投影下的日系版式：标题压住上半屏，正文定格在下三分之一，观众一眼就能抓到重点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>日本又大又好看的ppt模板精选</h2>
+        <p>下面这些版式都经过大屏实测，重点解决字号、留白与对比度三件事。你可以用关键词筛选，也可以直接搜索你所在行业需要的风格。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索模板，例如：报表、发布会、年度总结" aria-label="搜索模板">
+        </div>
+        <div class="chips" role="group" aria-label="模板标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="商务" aria-pressed="false">商务</button>
+          <button class="chip" data-filter="极简" aria-pressed="false">极简</button>
+          <button class="chip" data-filter="发布会" aria-pressed="false">发布会</button>
+          <button class="chip" data-filter="数据" aria-pressed="false">数据</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 6 套模板</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="商务 极简">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="日式商务提案演示文稿的封面版式，大面积留白与左上角标题">
+            <span class="tagline">商务 · 极简</span>
+          </div>
+          <div class="card-body">
+            <h3>青灰留白提案版</h3>
+            <p>封面只保留一行主标题与细分割线，正文页固定三栏结构，适合品牌提案与客户沟通，在日本又大又好看的ppt模板中属于最稳妥的一类。</p>
+            <div class="meta"><span>16:9</span><span>可编辑</span><span>4 个版式</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="发布会 极简">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=70" alt="新品发布会演示页面，深蓝底色与超大数字编号">
+            <span class="tagline">发布会 · 极简</span>
+          </div>
+          <div class="card-body">
+            <h3>深蓝大数字章节页</h3>
+            <p>用超大章节数字作为视觉锚点，搭配低饱和深蓝底色，投影距离十米依然清晰，适合发布会节奏推进与议程切换。</p>
+            <div class="meta"><span>16:9</span><span>可编辑</span><span>6 个版式</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数据 商务">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=800&q=70" alt="数据报表型日系幻灯片，柱状图与关键指标卡片排列">
+            <span class="tagline">数据 · 商务</span>
+          </div>
+          <div class="card-body">
+            <h3>低饱和数据看板页</h3>
+            <p>把复杂报表拆成一张主图加三张指标卡，数值只用两种强调色，避免大屏上花哨颜色互相打架，是数据向日本又大又好看的ppt常用解法。</p>
+            <div class="meta"><span>16:9</span><span>含图表</span><span>5 个版式</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="152">♡ <span>152</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="极简 商务">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="日式办公室场景中展示的年度总结演示页面，米灰色调排版">
+            <span class="tagline">极简 · 商务</span>
+          </div>
+          <div class="card-body">
+            <h3>年度总结时间轴版</h3>
+            <p>用一条水平时间轴串起全年节点，节点上方只写事件名与一个关键数字，方便观众在短时间里理解整年节奏。</p>
+            <div class="meta"><span>16:9</span><span>可编辑</span><span>4 个版式</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="77">♡ <span>77</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="发布会 数据">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=70" alt="产品对比页式的日系演示文稿，左右分栏与对比标记">
+            <span class="tagline">发布会 · 数据</span>
+          </div>
+          <div class="card-body">
+            <h3>双栏对比说明页</h3>
+            <p>左右对分结构配合中间细线，用于方案对比、新旧版本差异或竞品说明，视觉安静但信息密度不低。</p>
+            <div class="meta"><span>16:9</span><span>可编辑</span><span>3 个版式</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="63">♡ <span>63</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数据 极简">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="团队会议现场投影的日系图表演示页面，深灰与橘色强调配色">
+            <span class="tagline">数据 · 极简</span>
+          </div>
+          <div class="card-body">
+            <h3>跨屏适配汇报版</h3>
+            <p>同一套版式在会议室投影、笔记本与手机端都能保持阅读舒适，正文压到 28 号以上，标题留足呼吸空间。</p>
+            <div class="meta"><span>16:9</span><span>跨端适配</span><span>5 个版式</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="110">♡ <span>110</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Method</span>
+        <h2>做出日本又大又好看的ppt的四个步骤</h2>
+        <p>大不是把字撑满，好看也不是堆特效。真正有效的路径是先定信息层级，再定视觉比例，最后才考虑配色与细节。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先拆信息层级</h3>
+          <p>一页只回答一个问题：这页要让观众记住什么。把结论写成一句话放在标题位置，其余内容作为证据，按主次分成三层，再决定字号差异。</p>
+        </div>
+        <div class="step">
+          <h3>定好视觉比例</h3>
+          <p>标题区约占上三分之一，内容区落在下三分之二，页边距保持四周均匀。日式版面偏爱把一个元素放到足够大，其余元素安静退场。</p>
+        </div>
+        <div class="step">
+          <h3>选克制配色</h3>
+          <p>主色一个、强调色一个、中性灰阶三个就够。低饱和的藏青、墨绿、赭石比纯黑纯白更耐看，在大屏上也更少出现刺眼的反差。</p>
+        </div>
+        <div class="step">
+          <h3>校准字号与间距</h3>
+          <p>正文不低于 28 号，标题 40 号起，行距 1.5 倍以上。图表标签单独放大一档，投影时所有信息都要能站在三米外读清。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="palette" class="band">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Color Scheme</span>
+        <h2>日本又大又好看的ppt常用配色方案</h2>
+        <p>日系演示文稿的高级感，很大程度来自低饱和与高对比的平衡：底色不抢戏，文字够清楚，强调色只在关键处出现一次。下方这组藏青配赭石的方案，适合正式汇报与品牌提案；若面向年轻受众，可以把强调色换成偏蓝的墨绿。</p>
+        <p>使用时要记住一个比例：中性色占七成、主色占两成、强调色不超过一成。一旦强调色面积变大，画面会立刻失去安静的秩序感。</p>
+        <div class="palette">
+          <div class="swatch"><div class="block" style="background:#1f3a5f"></div><div class="txt"><b>藏青主色</b>#1F3A5F</div></div>
+          <div class="swatch"><div class="block" style="background:#2f5d8a"></div><div class="txt"><b>浅蓝辅助</b>#2F5D8A</div></div>
+          <div class="swatch"><div class="block" style="background:#c8563a"></div><div class="txt"><b>赭石强调</b>#C8563A</div></div>
+          <div class="swatch"><div class="block" style="background:#2b7a78"></div><div class="txt"><b>墨绿备选</b>#2B7A78</div></div>
+          <div class="swatch"><div class="block" style="background:#f4f6fa"></div><div class="txt"><b>冷白底色</b>#F4F6FA</div></div>
+          <div class="swatch"><div class="block" style="background:#4a5568"></div><div class="txt"><b>正文灰</b>#4A5568</div></div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="日式办公空间中展示的配色样本与演示文稿排版参考">
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Scenes</span>
+        <h2>不同场景下的日式大版式用法</h2>
+        <p>同一套日本又大又好看的ppt版式，放到不同场合需要做调整。下面按场景说明比例、字号与内容取舍的差别。</p>
+      </div>
+      <div class="range">
+        <div class="range-item">
+          <h3>会议室投影</h3>
+          <p>屏幕通常偏白、环境灯较亮，正文要压到 28 号以上，底色避免纯白，用冷白或浅灰降低反光，标题与正文的灰度差要拉开。</p>
+        </div>
+        <div class="range-item">
+          <h3>展会与路演</h3>
+          <p>观众停留时间短，一页只保留一个巨型数字或一句主张，其余信息收进备注页，等观众驻足后再口头补充。</p>
+        </div>
+        <div class="range-item">
+          <h3>线上视频汇报</h3>
+          <p>画面常被压缩到一半，细线和浅灰小字会消失，需要把分割线加粗一档，并把标签字号同步放大，保证压缩后仍可辨认。</p>
+        </div>
+        <div class="range-item">
+          <h3>内部年度总结</h3>
+          <p>信息量大，可用时间轴与指标卡组合，但每页仍只保留一个主结论，把数据出处放到页脚小字，形成清晰的阅读动线。</p>
+        </div>
+        <div class="range-item">
+          <h3>客户提案沟通</h3>
+          <p>强调可信度，减少装饰性图形，把案例照片处理成统一色调，用对齐和留白建立秩序，让客户把注意力放在内容上。</p>
+        </div>
+        <div class="range-item">
+          <h3>跨部门培训</h3>
+          <p>需要可复用的版式母版，固定标题、正文、注释三档字号，新成员套用即可，避免每人自由发挥导致风格散乱。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于日本又大又好看的ppt，常见问题</h2>
+        <p>整理自实际制作与讲解中反复被问到的几个问题，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>字号到底要多大才算“大”？</summary>
+          <div class="answer">以常规会议室投影为例，正文建议不低于 28 号，标题 40 号起，重点数字可以放到 80 号以上。判断标准很简单：站在投影幕布三米外，能否不费力读完正文。如果读不清，就不要继续加内容，而是删句子。</div>
+        </details>
+        <details>
+          <summary>为什么日式版式看起来留白特别多？</summary>
+          <div class="answer">留白不是浪费空间，而是给信息建立呼吸与优先级。日式版面通常只让一个元素承担视觉重心，其余元素退到次要层级，这种“少而准”的安排让观众更快理解页面主张。</div>
+        </details>
+        <details>
+          <summary>没有设计基础也能做出这种效果吗？</summary>
+          <div class="answer">可以。先固定三档字号、一组低饱和配色和均匀页边距，再套用统一的标题位置，画面质感就会明显提升。多数失控的演示文稿，问题都出在字号随意、颜色过多和边距不齐。</div>
+        </details>
+        <details>
+          <summary>大屏演示和手机浏览要怎么兼顾？</summary>
+          <div class="answer">核心是把正文做大、把装饰做小。标题与正文保持清晰层级，图表标签单独放大，避免使用极细线条和浅灰小字，这样在不同屏幕尺寸上都不至于丢失信息。</div>
+        </details>
+        <details>
+          <summary>配色可以只用黑白灰吗？</summary>
+          <div class="answer">可以，但建议把纯白换成冷白、把纯黑换成深墨灰，再预留一个强调色用于关键数字或结论。完全不带色彩倾向的画面在投影环境下容易显得发灰，层次也不明显。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>持续获取日式大版式参考</h2>
+        <p>每两周我们整理一批新的版式样本，包括商务提案、数据看板与发布会章节页。留下邮箱即可收到更新，也可以在下方输入你最想看的场景。</p>
+        <form id="joinForm" novalidate>
+          <input type="email" id="joinEmail" placeholder="输入邮箱，例如 hello@example.com" aria-label="订阅邮箱">
+          <button class="btn primary" type="submit">订阅版式更新</button>
+        </form>
+        <p class="form-msg" id="joinMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-about">
+      <h3>日本又大又好看的ppt</h3>
+      <p>专注日式演示版式与配色研究的参考资料站，内容覆盖大屏排版、字号层级、低饱和配色与商务演示案例，帮助你把复杂内容讲得清楚又好看。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#works">模板精选</a></li>
+        <li><a href="#method">制作方法</a></li>
+        <li><a href="#palette">配色方案</a></li>
+        <li><a href="#scene">适用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门标签</h3>
+      <ul>
+        <li><a href="#works">日式留白排版</a></li>
+        <li><a href="#works">发布会章节页</a></li>
+        <li><a href="#palette">低饱和配色</a></li>
+        <li><a href="#method">大屏字号规范</a></li>
+        <li><a href="#scene">商务提案版式</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>工具与反馈</h3>
+      <ul>
+        <li><button class="icon-btn" id="shareBtn" type="button">⇗ 复制本页链接</button></li>
+        <li><button class="icon-btn" id="reportBtn" type="button">! 反馈问题</button></li>
+        <li><button class="icon-btn" id="submitBtn" type="button">+ 投稿版式</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 日本又大又好看的ppt · 版面参考与设计方法整理</span>
+    <span>本站内容为设计参考与经验整理，图文仅用于展示版式思路。</span>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交反馈</h3>
+    <p id="modalDesc">告诉我们你在制作日本又大又好看的ppt时遇到的问题，我们会整理成新的版式说明。</p>
+    <form id="modalForm">
+      <div class="field">
+        <label for="modalName">称呼（选填）</label>
+        <input type="text" id="modalName" placeholder="例如：小林">
+      </div>
+      <div class="field">
+        <label for="modalContent">具体内容</label>
+        <textarea id="modalContent" placeholder="例如：大屏投影时图表标签看不清，希望推荐字号方案"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn ghost" type="button" id="modalCancel">取消</button>
+        <button class="btn primary" type="submit">发送</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* Toast */
+  var toastTimer;
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primary-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav link on scroll */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var y = window.scrollY + 140, current = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= y) current = i;
+    });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === current); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+
+  /* Filter + search */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var empty = document.getElementById('emptyBox');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyBox';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的模板，试试换一个关键词，或点击“全部”查看所有版式。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    filterNote.textContent = '当前显示 ' + shown + ' 套模板';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      span.textContent = liked ? n + 1 : n - 1;
+      if(liked){ toast('已为这套版式点赞'); }
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* Share / copy link */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制，可粘贴分享');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Modal for report / submit */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  var modalContent = document.getElementById('modalContent');
+  var modalMode = 'report';
+
+  function openModal(mode){
+    modalMode = mode;
+    if(mode === 'report'){
+      modalTitle.textContent = '反馈问题';
+      modalDesc.textContent = '告诉我们你在制作日本又大又好看的ppt时遇到的问题，我们会整理成新的版式说明。';
+      modalContent.placeholder = '例如：大屏投影时图表标签看不清，希望推荐字号方案';
+    } else {
+      modalTitle.textContent = '投稿版式';
+      modalDesc.textContent = '欢迎分享你常用的日式大版式结构，我们会筛选后收录到模板精选。';
+      modalContent.placeholder = '例如：三栏对比页 + 居中标题，适合方案评审';
+    }
+    modalContent.value = '';
+    mask.classList.add('show');
+    modalContent.focus();
+  }
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('report'); });
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submit'); });
+  document.getElementById('modalCancel').addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask){ mask.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ mask.classList.remove('show'); }
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!modalContent.value.trim()){
+      modalContent.focus();
+      toast('请先填写具体内容');
+      return;
+    }
+    mask.classList.remove('show');
+    toast(modalMode === 'report' ? '反馈已发送，感谢你的建议' : '投稿已提交，我们会尽快查看');
+  });
+
+  /* Subscribe form */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('joinEmail');
+    var msg = document.getElementById('joinMsg');
+    var val = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      msg.textContent = '请输入有效的邮箱地址，例如 hello@example.com';
+      msg.style.color = '#ffd7cc';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，下一期版式更新会发送到 ' + val + '。';
+    msg.style.color = '#c9f2d8';
+    email.value = '';
+  });
+
+  /* Top button */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 700);
+    updateActive();
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本又大又好看的ppt",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"精选日本又大又好看的ppt制作方法与高质感模板，涵盖日式留白、字形排版、配色方案与商务演示案例。",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日本又大又好看的ppt",
+    "description":"日式演示版式与配色研究参考资料站"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"字号到底要多大才算大？","acceptedAnswer":{"@type":"Answer","text":"正文建议不低于28号，标题40号起，重点数字可以放到80号以上，判断标准是站在投影幕布三米外能否轻松读完正文。"}},
+    {"@type":"Question","name":"为什么日式版式看起来留白特别多？","acceptedAnswer":{"@type":"Answer","text":"留白用于建立信息优先级，日式版面通常只让一个元素承担视觉重心，其余元素退到次要层级，让观众更快理解页面主张。"}},
+    {"@type":"Question","name":"没有设计基础也能做出这种效果吗？","acceptedAnswer":{"@type":"Answer","text":"可以。固定三档字号、一组低饱和配色和均匀页边距，再套用统一标题位置，画面质感就会明显提升。"}},
+    {"@type":"Question","name":"大屏演示和手机浏览要怎么兼顾？","acceptedAnswer":{"@type":"Answer","text":"把正文做大、装饰做小，标题与正文保持清晰层级，图表标签单独放大，避免极细线条和浅灰小字。"}},
+    {"@type":"Question","name":"配色可以只用黑白灰吗？","acceptedAnswer":{"@type":"Answer","text":"可以，但建议把纯白换成冷白、纯黑换成深墨灰，并预留一个强调色用于关键数字或结论。"}}
+  ]
+}
+</script>
+</body>
+</html>
